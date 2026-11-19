@@ -1,0 +1,344 @@
+*
+{
+    box-sizing: border-box;
+}
+
+body
+{
+    margin: 0;
+    background-color: #121212;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, p
+{
+    margin-top: 0;
+}
+
+h2
+{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1.15;
+}
+
+h2 span
+{
+    color: #e63946;
+}
+
+a
+{
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/*CABEÇALHO*/
+#topo
+{
+    padding: 75px 20px;
+    text-align: center;
+    color: white;
+    background-color: #000000;
+    background-image: url(../imagens/topo.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll;
+    background-size: cover;
+}
+
+#topo h1
+{
+    margin: 12px 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 64px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+#topo h1 span
+{
+    color: #ffcc33;
+}
+
+.selo
+{
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.chamada
+{
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-style: italic;
+}
+
+.data
+{
+    margin: 25px 0;
+    color: #ffcc33;
+    font-weight: bold;
+}
+
+.botao
+{
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 900;
+}
+
+/*SEÇÕES GERAIS*/
+.secao
+{
+    padding: 65px 9%;
+}
+
+.secao h2
+{
+    margin-bottom: 20px;
+}
+
+.etiqueta
+{
+    color: #e76b32;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.introducao
+{
+    margin-bottom: 30px;
+    font-size: 22px;
+}
+
+/*SOBRE*/
+.sobre
+{
+    background-color: #1c1c1c;
+}
+
+.sobre p
+{
+    max-width: 750px;
+}
+
+blockquote
+{
+    margin: 30px 0 0;
+    padding: 18px 25px;
+    border-left: 6px solid #c8102e;
+    background-color: #262626;
+    color: #ffcc33;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/*CARDÁPIO*/
+.atracoes
+{
+    background-color: #121212;
+}
+
+.lista-cartoes
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.cartao
+{
+    display: inline-block;
+    vertical-align: top;
+    width: 47%;
+    min-height: 230px;
+    margin: 1%;
+    padding: 25px;
+    border-radius: 14px;
+    color: white;
+}
+
+.cartao h3
+{
+    margin-bottom: 5px;
+    font-family: Georgia, serif;
+    font-size: 29px;
+}
+
+.cartao p
+{
+    margin-bottom: 8px;
+}
+
+.horario
+{
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.genero
+{
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.cartao-vermelho{background-color: #c8102e;}
+.cartao-laranja{background-color: #e76b32;}
+.cartao-preto
+{
+    background-color: #2b2b2b;
+    border: 1px solid #444444;
+}
+.cartao-vinho{background-color: #8e1b1b;}
+
+/*HORÁRIOS*/
+.programacao{background-color: #1c1c1c;}
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th
+{
+    padding: 14px 15px;
+    background-color: #c8102e;
+    color: white;
+    font-size: 14px;
+    text-align: left;
+}
+
+td
+{
+    padding: 14px 15px;
+    border-bottom: 1px solid #333333;
+}
+
+tbody tr:nth-child(even)
+{
+    background-color: #262626;
+}
+
+.linha-destaque
+{
+    color: #ffcc33;
+    font-weight: 900;
+}
+
+/*EXPERIÊNCIAS*/
+.experiencias
+{
+    background-color: #1c1c1c;
+}
+
+.lista-experiencias
+{
+    display: flex;
+}
+
+.experiencia
+{
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    margin: 1%;
+    padding: 15px;
+    background-color: #262626;
+    border-radius: 12px;
+}
+
+.experiencia img
+{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.experiencia h3
+{
+    margin: 15px 0 5px;
+    color: #ffcc33;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+/*INFORMAÇÕES E RESERVAS*/
+.informacoes
+{
+    background-color: #121212;
+}
+
+.aviso
+{
+    margin-bottom: 20px;
+    padding: 15px;
+    border-left: 6px solid #e76b32;
+    background-color: #ffcc33;
+    color: #1a1a1a;
+    font-weight: bold;
+}
+
+.informacoes ul
+{
+    margin: 0 0 20px;
+    padding: 0;
+    list-style: none;
+}
+
+.informacoes li
+{
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.ficticio
+{
+    color: #bbbbbb;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/*RODAPÉ*/
+footer
+{
+    padding: 45px 20px;
+    background-color: #000000;
+    border-top: 4px solid #c8102e;
+    color: white;
+    text-align: center;
+}
+
+footer h2
+{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 36px;
+}
+
+footer h2 span
+{
+    color: #ffcc33;
+}
+
+.copyright
+{
+    font-size: 12px;
+}
+
+footer a
+{
+    color: #ffcc33;
+}
